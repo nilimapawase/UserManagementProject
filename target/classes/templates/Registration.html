@@ -1,0 +1,41 @@
+<html>
+	<head></head>
+	<body>
+		<form action="#" th:action="@{/register}" th:object="${User}" method="post">
+			<table>
+				<thead></thead>
+				<tbody>
+					<tr>
+						<td>User Name:</td>
+						<td><input type="text" placeholder="enter your name" th:field="*{user_name}"/></td>
+					</tr>
+					<tr>
+						<td>Email Address:</td>
+						<td><input type="text" placeholder="enter your email address" th:field="*{email_address}"/></td>
+					</tr>
+					<tr>
+						<td>Mobile Number:</td>
+						<td><input type="text" placeholder="enter your mobile number" th:field="*{mobile_number}"/></td>
+					</tr>
+					<tr>
+						<td>City:</td>
+						<td><input type="text" placeholder="enter your city" th:field="*{city}"/></td>
+					</tr>
+					<tr>
+						<td>Password:</td>
+						<td><input type="password" placeholder="enter your password" th:field="*{password}"/></td>
+					</tr>
+					<tr>
+						<td>Role:</td>
+						<td><input type="text" placeholder="enter your role" th:field="*{role}"/></td>
+					</tr>
+					<tr>
+							<td>
+								<input type="submit" value="Submit"/>
+							</td>
+					</tr>
+				</tbody>
+			</table>
+		</form>
+	</body>
+</html>

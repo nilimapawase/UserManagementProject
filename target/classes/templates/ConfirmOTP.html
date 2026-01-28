@@ -1,0 +1,21 @@
+<h4>Confirm OTP</h4>
+<form action="#" th:action="@{/ConfirmOTP}" th:object="${otpform}" method="post">
+			<table>
+				<thead></thead>
+				<tbody>
+					<tr>
+						<td>Enter OTP:</td>
+						<td><input type="text" placeholder="enter your otp" th:field="*{user_otp}"/></td>
+					</tr>
+					<tr>
+						<td>
+							<input type="submit" value="Submit"/>
+						</td>
+					</tr>
+					
+		</tr>
+	</table>
+</form>
+
+<h2 style="color:green" th:text="${successmsg}"></h2>
+<h2 style="color:red" th:text="${errormsg}"></h2>
